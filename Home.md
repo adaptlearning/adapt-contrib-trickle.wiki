@@ -1,4 +1,4 @@
-#adapt-contrib-trickle
+#Trickle
 
 **Trickle** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).   
 
