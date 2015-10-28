@@ -71,4 +71,4 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ##Limitations
  
-No known limitations.  
+Accessibility on iOS < 8 is broken. Please use iOS 8+ if you want to have accessible trickle.
