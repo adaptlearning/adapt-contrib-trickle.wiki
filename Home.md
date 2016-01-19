@@ -21,7 +21,9 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 ## Settings Overview
 
-**Trickle** may be configured on two levels: article (*articles.json*) and block (*blocks.json*). The **Enable on Child Blocks** attribute determines whether the configuration applies only to the article or to the article's blocks. Attributes set in a child block override those set by its parent article. _(In the Adapt framework **Trickle** may also be added to_ course.json _as a simple switch to enable/disable **Trickle** during development. Its attributes will not be inherited by its child elements.)_ 
+- **Trickle** may be configured on two levels: article (*articles.json*) and block (*blocks.json*). The **Enable on Child Blocks** attribute determines whether the configuration applies only to the article or to the article's blocks. Attributes set in a child block override those set by its parent article. 
+- **Trickle**'s **Completion Attribute** may be changed from the default in Settings.
+- _(In the Adapt framework **Trickle** may also be added to_ course.json _as a simple switch to enable/disable **Trickle** during development. Its attributes will not be inherited by its child elements.)_ 
 
 ### Attributes
 
@@ -68,6 +70,8 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 >>**Completion Required** (`_isCompletionRequired`): Forces the user to complete the block/article before the step is unlocked. If the block/article is reset on a page revisit, the lock will be reapplied.
   
 >>**Locked On Revisit** (`_isLockedOnRevisit`): On every page revisit the step will be relocked.  
+
+>**Completion Attribute** (`_completionAttribute`): Defines which completion attribute is used to test when the trickle button should be displayed. By default this is `_isInteractionComplete` but can be changed to the core data attribute `_isComplete`.  
 
 ##Limitations
  
