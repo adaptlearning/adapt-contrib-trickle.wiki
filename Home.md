@@ -1,4 +1,4 @@
-#Trickle
+# Trickle
 
 **Trickle** is a *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).   
 
@@ -8,7 +8,7 @@
 
 [Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-trickle/wiki/Usage-and-Tips)  
 
-##Installation
+## Installation
 
 As one of Adapt's *[core extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Trickle** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -73,6 +73,6 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 >**Completion Attribute** (`_completionAttribute`): Defines which completion attribute is used to test when the trickle button should be displayed. By default this is `_isInteractionComplete` but can be changed to the core data attribute `_isComplete`.  
 
-##Limitations
+## Limitations
  
 Accessibility on iOS < 8 is broken. Please use iOS 8+ if you want to have accessible trickle.
